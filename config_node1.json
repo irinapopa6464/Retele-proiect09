@@ -1,0 +1,21 @@
+{
+  "name": "Nod1",
+  "host": "localhost",
+  "port": 5001,
+  "proximity_list": [
+    {"host": "localhost", "port": 5002},
+    {"host": "localhost", "port": 5003}
+  ],
+  "services": [
+    {
+      "name": "http_server",
+      "start": "python -m http.server 8081",
+      "stop": ""
+    },
+    {
+      "name": "notepad",
+      "start": "notepad.exe",
+      "stop": ""
+    }
+  ]
+}
